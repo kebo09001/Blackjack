@@ -1,0 +1,15 @@
+C:\Github\Blackjack\Blackjack\Blackjack\bin\Debug\net10.0\Blackjack.exe
+C:\Github\Blackjack\Blackjack\Blackjack\bin\Debug\net10.0\Blackjack.deps.json
+C:\Github\Blackjack\Blackjack\Blackjack\bin\Debug\net10.0\Blackjack.runtimeconfig.json
+C:\Github\Blackjack\Blackjack\Blackjack\bin\Debug\net10.0\Blackjack.dll
+C:\Github\Blackjack\Blackjack\Blackjack\bin\Debug\net10.0\Blackjack.pdb
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.AssemblyInfoInputs.cache
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.AssemblyInfo.cs
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.csproj.CoreCompileInputs.cache
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.dll
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\refint\Blackjack.dll
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.pdb
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.genruntimeconfig.cache
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\ref\Blackjack.dll
+C:\Github\Blackjack\Blackjack\Blackjack\obj\Debug\net10.0\Blackjack.csproj.Up2Date
